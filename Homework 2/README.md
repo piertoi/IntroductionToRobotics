@@ -1,12 +1,11 @@
-# Series Circuit Analysis (5 V DC)
+# 1.Series Circuit Analysis (5 V DC)
 
 This document contains the calculations for the series circuit, fulfilling the requirements for selecting resistor values, calculating current, voltage drops, power dissipation, and verifying Kirchhoff's Voltage Law (KVL).
 
 ## 2. Component Selection
 
 *   **Source Voltage ($V_s$):** 5 V
-*   **LED Forward Voltage ($V_{LED}$):** 2 V
-*   **Voltage required across resistors ($V_R$):** $5\ V - 2\ V = 3\ V$
+*   **LED Forward Voltage ($V_{LED}$):** 2 V (theoretical target)
 *   **Chosen Resistors:** Two $100\ \Omega$ resistors connected in series.
     *   $R_1 = 100\ \Omega$
     *   $R_2 = 100\ \Omega$
@@ -15,8 +14,8 @@ This document contains the calculations for the series circuit, fulfilling the r
 ## 3. Calculations and KVL Verification
 
 ### A. Calculate the Current
-Using Ohm's Law ($I = V / R$) to find the real current passing through the circuit:
-$$I = \frac{V_R}{R_{total}} = \frac{3\ V}{200\ \Omega} = 0.015\ A$$
+Using Ohm's Law to find the theoretical current passing through the circuit:
+$$I = \frac{V_s - V_{LED}}{R_{total}} = \frac{3\ V}{200\ \Omega} = 0.015\ A$$
 
 **Current ($I$):** $15\ mA$ 
 *(Note: This falls perfectly within the required 5-20 mA range).*
@@ -38,4 +37,10 @@ $$V_{R1} + V_{R2} + V_{LED} = V_s$$
 $$1.5\ V + 1.5\ V + 2.0\ V = 5.0\ V$$
 $$5.0\ V = 5.0\ V$$
 
-**Conclusion:** KVL is verified successfully. The sum of the voltage drops equals the source voltage.
+## 4. Simulation Results
+
+![Circuit Simulation](image_d9f865.png)
+
+The simulation confirms that the circuit behaves as expected and operates safely. As shown in the simulation output, the current flowing through the circuit is 15.855 mA, which successfully meets the 5-20 mA requirement. 
+
+The slight difference between our theoretical calculation (15 mA) and the simulated current (15.855 mA) occurs because the simulator uses a realistic diode model. Instead of a fixed 2V drop, the specific LED model in the simulation has a forward voltage of 1.829 V at this current level. The overall circuit logic and KVL principles remain completely valid.

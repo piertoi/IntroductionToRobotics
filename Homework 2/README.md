@@ -44,3 +44,63 @@ $$5.0\ V = 5.0\ V$$
 The simulation confirms that the circuit behaves as expected and operates safely. As shown in the simulation output, the current flowing through the circuit is 15.855 mA, which successfully meets the 5-20 mA requirement. 
 
 The slight difference between our theoretical calculation (15 mA) and the simulated current (15.855 mA) occurs because the simulator uses a realistic diode model. Instead of a fixed 2V drop, the specific LED model in the simulation has a forward voltage of 1.829 V at this current level. The overall circuit logic and KVL principles remain completely valid.
+
+# Parallel Circuit Analysis (9 V DC)
+
+This document contains the calculations for the parallel circuit, fulfilling the requirements for selecting resistor values, calculating branch currents, total current, power dissipation, and verifying Kirchhoff's Current Law (KCL) and Voltage Law (KVL).
+
+## 2. Component Selection
+
+*   **Source Voltage ($V_s$):** 9 V DC
+*   **LED Forward Voltage ($V_{LED}$):** 2 V (assumed target for both LEDs)
+*   **Voltage required across resistors ($V_R$):** $9\ V - 2\ V = 7\ V$ (same for both parallel branches)
+*   **Chosen Resistors:** 
+    *   Branch 1: $R_1 = 600\ \Omega$
+    *   Branch 2: $R_2 = 900\ \Omega$
+
+## 3. Calculations and Law Verifications
+
+### A. Calculate Each Branch Current
+In a parallel circuit, each branch receives the full source voltage. Therefore, the voltage drop across the resistors in each branch is 7 V. Using Ohm's Law ($I = V / R$):
+
+*   **Branch 1 Current ($I_1$):** 
+    $$I_1 = \frac{7\ V}{600\ \Omega} \approx 0.01167\ A\ (11.67\ mA)$$
+*   **Branch 2 Current ($I_2$):** 
+    $$I_2 = \frac{7\ V}{900\ \Omega} \approx 0.00778\ A\ (7.78\ mA)$$
+
+*(Note: Both currents are different and successfully fall within the required 5-20 mA range).*
+
+### B. Calculate Total Current & Verify KCL
+Kirchhoff's Current Law (KCL) states that the total current entering a junction equals the sum of the currents leaving the junction (the individual branch currents).
+
+$$I_{total} = I_1 + I_2$$
+$$I_{total} = 11.67\ mA + 7.78\ mA = 19.45\ mA$$
+
+**Total Current:** $19.45\ mA$ (This verifies KCL).
+
+### C. Power Dissipated by Resistors
+Calculating the power dissipated as heat by each resistor ($P = V \times I$):
+
+*   **$P_{R1}$:** $7\ V \times 0.01167\ A \approx 0.0817\ W\ (81.7\ mW)$
+*   **$P_{R2}$:** $7\ V \times 0.00778\ A \approx 0.0545\ W\ (54.5\ mW)$
+
+### D. Verify KVL (Kirchhoff's Voltage Law)
+KVL states that the sum of the voltage drops in any closed loop must equal the source voltage. We verify this for each parallel loop independently:
+
+**Loop 1 (Branch 1):**
+$$V_{R1} + V_{LED1} = V_s$$
+$$7\ V + 2\ V = 9\ V$$
+$$9\ V = 9\ V$$
+
+**Loop 2 (Branch 2):**
+$$V_{R2} + V_{LED2} = V_s$$
+$$7\ V + 2\ V = 9\ V$$
+$$9\ V = 9\ V$$
+
+**Conclusion:** Both KCL and KVL are verified successfully.
+
+## 4. Simulation Results
+
+![Parallel Circuit Simulation](image_dad63b.png)
+
+The simulation visualizes the parallel circuit powered by the 9V DC source. It confirms the circuit structure, showing the total current splitting into the two separate branches containing the $900\ \Omega$ and $600\ \Omega$ resistors, which successfully illuminate both LEDs independently.

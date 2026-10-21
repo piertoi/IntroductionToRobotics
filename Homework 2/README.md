@@ -1,1 +1,41 @@
-Series Circuit Analysis (5 V DC)This document details the solution for a simple series circuit consisting of a 5V DC voltage source, an LED (estimated forward voltage of 2V), and two resistors connected in series.Initial Known Parameters:Source voltage ($V_{source}$): 5VLED forward voltage ($V_{LED}$): ~2VVoltage to be dropped across the resistors ($V_R$): $5V - 2V = 3V$Chosen resistors: $R_1 = 100 \Omega$ and $R_2 = 100 \Omega$Requirement 2 Solution: Choosing values for a 5-20 mA currentTo ensure a current between 5 mA and 20 mA through the LED, we chose to use two $100 \Omega$ resistors in series.The total (equivalent) resistance of the circuit is:$$R_{total} = R_1 + R_2 = 100 \Omega + 100 \Omega = 200 \Omega$$The expected theoretical current is calculated based on the voltage drop across the resistor group (3V):$$I = \frac{V_R}{R_{total}} = \frac{3V}{200 \Omega} = 0.015 A = 15 mA$$Conclusion: The obtained current of 15 mA fits perfectly within the required 5-20 mA range, ensuring the safe operation of the LED.Requirement 3 Solution: Calculations and KVL verificationUsing the previously calculated current ($I = 0.015 A$), we will determine the parameters for each component.1. Circuit CurrentSince it is a series circuit, the current is the same through all components:$$I_{R1} = I_{R2} = I_{LED} = 15 mA$$2. Voltage DropsWe apply Ohm's Law ($V = I \cdot R$) for each resistor:Voltage drop across $R_1$:$$V_{R1} = 0.015 A \cdot 100 \Omega = 1.5 V$$Voltage drop across $R_2$:$$V_{R2} = 0.015 A \cdot 100 \Omega = 1.5 V$$3. Power DissipatedWe calculate the power dissipated as heat by each resistor using the formula $P = V \cdot I$:Power dissipated by $R_1$:$$P_{R1} = 1.5 V \cdot 0.015 A = 0.0225 W = 22.5 mW$$Power dissipated by $R_2$:$$P_{R2} = 1.5 V \cdot 0.015 A = 0.0225 W = 22.5 mW$$(These values are very small, meaning standard 0.25W resistors will handle the load without any issues).4. KVL Verification (Kirchhoff's Voltage Law)Kirchhoff's Voltage Law (KVL) states that the sum of the voltage drops in a closed loop must equal the voltage provided by the source.$$V_{source} = V_{R1} + V_{R2} + V_{LED}$$$$5 V = 1.5 V + 1.5 V + 2.0 V$$$$5 V = 5 V
+# Series Circuit Analysis (5 V DC)
+
+This document contains the calculations for the series circuit, fulfilling the requirements for selecting resistor values, calculating current, voltage drops, power dissipation, and verifying Kirchhoff's Voltage Law (KVL).
+
+## 2. Component Selection
+
+*   **Source Voltage ($V_s$):** 5 V
+*   **LED Forward Voltage ($V_{LED}$):** 2 V
+*   **Voltage required across resistors ($V_R$):** $5\ V - 2\ V = 3\ V$
+*   **Chosen Resistors:** Two $100\ \Omega$ resistors connected in series.
+    *   $R_1 = 100\ \Omega$
+    *   $R_2 = 100\ \Omega$
+*   **Total Resistance ($R_{total}$):** $100\ \Omega + 100\ \Omega = 200\ \Omega$
+
+## 3. Calculations and KVL Verification
+
+### A. Calculate the Current
+Using Ohm's Law ($I = V / R$) to find the real current passing through the circuit:
+$$I = \frac{V_R}{R_{total}} = \frac{3\ V}{200\ \Omega} = 0.015\ A$$
+
+**Current ($I$):** $15\ mA$ 
+*(Note: This falls perfectly within the required 5-20 mA range).*
+
+### B. Voltage Drops
+Calculating the voltage drop across each individual resistor ($V = I \times R$):
+*   **$V_{R1}$:** $0.015\ A \times 100\ \Omega = 1.5\ V$
+*   **$V_{R2}$:** $0.015\ A \times 100\ \Omega = 1.5\ V$
+
+### C. Power Dissipated
+Calculating the power dissipated as heat by each resistor ($P = V \times I$):
+*   **$P_{R1}$:** $1.5\ V \times 0.015\ A = 0.0225\ W$ ($22.5\ mW$)
+*   **$P_{R2}$:** $1.5\ V \times 0.015\ A = 0.0225\ W$ ($22.5\ mW$)
+
+### D. Verify KVL (Kirchhoff's Voltage Law)
+KVL states that the sum of the voltage drops in a closed loop must equal the source voltage. 
+
+$$V_{R1} + V_{R2} + V_{LED} = V_s$$
+$$1.5\ V + 1.5\ V + 2.0\ V = 5.0\ V$$
+$$5.0\ V = 5.0\ V$$
+
+**Conclusion:** KVL is verified successfully. The sum of the voltage drops equals the source voltage.

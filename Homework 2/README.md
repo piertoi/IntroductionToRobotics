@@ -39,7 +39,7 @@ $$5.0\ V = 5.0\ V$$
 
 ## 4. Simulation Results
 
-![Circuit Simulation](image_d9f865.png)
+![Circuit Simulation](5c4ca6fc-e37b-44f1-9bad-e2136a3dd386.png)
 
 The simulation confirms that the circuit behaves as expected and operates safely. As shown in the simulation output, the current flowing through the circuit is 15.855 mA, which successfully meets the 5-20 mA requirement. 
 

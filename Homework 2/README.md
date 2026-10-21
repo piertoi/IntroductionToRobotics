@@ -101,6 +101,6 @@ $$9\ V = 9\ V$$
 
 ## 4. Simulation Results
 
-![Parallel Circuit Simulation](image_dad63b.png)
+![Parallel Circuit Simulation](79d242bd-6118-4995-b651-62a26b34e27e.png)
 
 The simulation visualizes the parallel circuit powered by the 9V DC source. It confirms the circuit structure, showing the total current splitting into the two separate branches containing the $900\ \Omega$ and $600\ \Omega$ resistors, which successfully illuminate both LEDs independently.

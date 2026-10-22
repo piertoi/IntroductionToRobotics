@@ -119,7 +119,7 @@ The simulation visualizes the parallel circuit powered by the 9V DC source. It c
 To compare the behaviors, the circuit was simulated in Falstad using two different capacitor arrangements:
 
 *   **Parallel Configuration:** The two capacitors are placed side-by-side. The LED fades out much slower.
-    ![Parallel RC Circuit](INSERT_PARALLEL_IMAGE_LINK_HERE.png)
+    ![Parallel RC Circuit](image_2026-10-22_031159711.png)
 *   **Series Configuration:** The two capacitors are connected end-to-end. The LED fades out much faster.
     ![Series RC Circuit](image_2026-10-22_030909793.png)
 

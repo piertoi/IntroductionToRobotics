@@ -104,3 +104,33 @@ $$9\ V = 9\ V$$
 ![Parallel Circuit Simulation](79d242bd-6118-4995-b651-62a26b34e27e.png)
 
 The simulation visualizes the parallel circuit powered by the 9V DC source. It confirms the circuit structure, showing the total current splitting into the two separate branches containing the $900\ \Omega$ and $600\ \Omega$ resistors, which successfully illuminate both LEDs independently.
+
+# 3. RC Circuit (12 V DC)
+
+## Requirement 1: Build the Circuit
+*   **Components Used:** A 12 V DC voltage source, a push button, a $1\ k\Omega$ resistor, a standard LED, and two $100\ \mu F$ capacitors.
+*   **Structure:** The circuit connects the 12V source through a push button to the capacitors. A resistor ($1\ k\Omega$) and an LED are connected in series with each other, and this combination is placed in parallel with the capacitors to provide a discharge path.
+
+## Requirement 2: Button Press Behavior
+*   **Pressing the button (Charging):** The 12V source is directly connected to the circuit. The capacitors charge up quickly, and the LED turns on.
+*   **Releasing the button (Discharging):** The 12V source is disconnected. The capacitors now act as the power source, discharging their stored energy through the $1\ k\Omega$ resistor and the LED. This causes the LED to fade out gradually as the voltage drops.
+
+## Requirement 3: Compare Series vs. Parallel Configurations
+To compare the behaviors, the circuit was simulated in Falstad using two different capacitor arrangements:
+
+*   **Parallel Configuration:** The two capacitors are placed side-by-side. The LED fades out much slower.
+    ![Parallel RC Circuit](INSERT_PARALLEL_IMAGE_LINK_HERE.png)
+*   **Series Configuration:** The two capacitors are connected end-to-end. The LED fades out much faster.
+    ![Series RC Circuit](INSERT_SERIES_IMAGE_LINK_HERE.png)
+
+## Requirement 4: Equivalent Capacitance and RC Time Constant
+The resistor used for discharging is $R = 1000\ \Omega$.
+
+**A. Parallel Configuration**
+*   **Equivalent Capacitance ($C_{eq}$):** $C_1 + C_2 = 100\ \mu F + 100\ \mu F = 200\ \mu F\ (0.0002\ F)$
+*   **RC Time Constant ($\tau$):** $\tau = R \times C_{eq} = 1000\ \Omega \times 0.0002\ F = 0.2\ seconds$
+
+**B. Series Configuration**
+*   **Equivalent Capacitance ($C_{eq}$):** $\frac{C_1 \times C_2}{C_1 + C_2} = \frac{100 \times 100}{100 + 100} = 50\ \mu F\ (0.00005\ F)$
+*   **RC Time Constant ($\tau$):** $\tau = R \times C_{eq} = 1000\ \Omega \times 0.00005\ F = 0.05\ seconds$
+

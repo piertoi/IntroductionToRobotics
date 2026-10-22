@@ -121,7 +121,7 @@ To compare the behaviors, the circuit was simulated in Falstad using two differe
 *   **Parallel Configuration:** The two capacitors are placed side-by-side. The LED fades out much slower.
     ![Parallel RC Circuit](INSERT_PARALLEL_IMAGE_LINK_HERE.png)
 *   **Series Configuration:** The two capacitors are connected end-to-end. The LED fades out much faster.
-    ![Series RC Circuit](INSERT_SERIES_IMAGE_LINK_HERE.png)
+    ![Series RC Circuit](image_2026-10-22_030909793.png)
 
 ## Requirement 4: Equivalent Capacitance and RC Time Constant
 The resistor used for discharging is $R = 1000\ \Omega$.

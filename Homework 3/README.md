@@ -33,10 +33,8 @@ This project simulates a fan speed control system using an ESP32 microcontroller
 
 ## Circuit Schematic and Assembly
 ![Assembled Circuit](nume_poza_circuit.jpg)
-*(Note: Replace 'nume_poza_circuit.jpg' with the actual filename of your uploaded photo)*
 
-[Optional: Insert Schematic Image Here]
+
 
 ## Video Demonstration
 [Link to the video demonstration](nume_fisier_video.mp4)
-*(Note: Replace 'nume_fisier_video.mp4' with the actual filename or a YouTube/Drive link if the file is too large for GitHub)*

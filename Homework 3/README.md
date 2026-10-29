@@ -37,4 +37,4 @@ This project simulates a fan speed control system using an ESP32 microcontroller
 
 
 ## Video Demonstration
-[Link to the video demonstration](nume_fisier_video.mp4)
+[Link to the video demonstration](https://youtu.be/HOAKCmnq7dM)

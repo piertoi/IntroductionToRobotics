@@ -32,7 +32,7 @@ This project simulates a fan speed control system using an ESP32 microcontroller
 5. **Serial Debugging:** Continuously prints the raw ADC value, the calculated PWM value, and the current operating level (Low/Medium/High) to the Serial Monitor.
 
 ## Circuit Schematic and Assembly
-![Assembled Circuit](nume_poza_circuit.jpg)
+![Assembled Circuit](WhatsApp Image 2026-10-29 at 01.13.36.jpeg)
 
 
 

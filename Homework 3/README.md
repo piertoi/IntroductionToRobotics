@@ -7,17 +7,17 @@ This project simulates a fan speed control system using an ESP32 microcontroller
 * **Potentiometer:** 
   * VCC to 3.3V
   * GND to GND
-  * Wiper (middle pin) to GPIO [Inserează Pin]
+  * Wiper (middle pin) to GPIO 18
 * **External LED (Fan Speed):** 
-  * Anode to GPIO [Inserează Pin] via a 220Ω resistor
+  * Anode to GPIO 32 via a 220Ω resistor
   * Cathode to GND
 * **RGB LED (Status Indicator):**
   * Common Cathode to GND
-  * Red Pin to GPIO [Inserează Pin] via a 220Ω resistor
-  * Green Pin to GPIO [Inserează Pin] via a 220Ω resistor
-  * Blue Pin to GPIO [Inserează Pin] via a 220Ω resistor
+  * Red Pin to GPIO 27 via a 220Ω resistor
+  * Green Pin to GPIO 14 via a 220Ω resistor
+  * Blue Pin to GPIO 12 via a 220Ω resistor
 * **Buzzer:**
-  * Positive (+) to GPIO [Inserează Pin] via a 220Ω resistor
+  * Positive (+) to GPIO 23 via a 220Ω resistor
   * Negative (-) to GND
 * **System Heartbeat:** Uses the ESP32 built-in LED (GPIO 2).
 

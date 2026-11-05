@@ -45,5 +45,5 @@ The `delay()` function is strictly avoided to allow continuous checking of the b
 *   `src/main.cpp`: The main application code.
 *   `platformio.ini`: PlatformIO configuration file.
 *   `README.md`: Project documentation.
-*   *[circuit](poza_schematica_tema_4.png)*
-*   *([Demonstration video](https://youtu.be/CeoLYR5alMs))*
+* ![Circuit](poza_schematica_tema_4.png)
+* [Demonstration video](https://youtu.be/CeoLYR5aLMs)

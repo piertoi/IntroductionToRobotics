@@ -46,7 +46,7 @@ The `delay()` function is strictly avoided to allow continuous checking of the b
 *   `platformio.ini`: PlatformIO configuration file.
 *   `README.md`: Project documentation.
 *   *(Include your schematic file here, e.g., `schematic.png/pdf`)*
-*   *(Include a link or the file for the demonstration video here)*
+*   *([Include a link or the file for the demonstration video here](https://youtu.be/CeoLYR5alMs))*
 
 ## How to Run
 1.  Open the folder in VS Code with the PlatformIO extension installed.

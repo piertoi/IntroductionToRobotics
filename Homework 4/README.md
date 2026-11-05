@@ -45,16 +45,5 @@ The `delay()` function is strictly avoided to allow continuous checking of the b
 *   `src/main.cpp`: The main application code.
 *   `platformio.ini`: PlatformIO configuration file.
 *   `README.md`: Project documentation.
-*   *(Include your schematic file here, e.g., `schematic.png/pdf`)*
-*   *([Include a link or the file for the demonstration video here](https://youtu.be/CeoLYR5alMs))*
-
-## How to Run
-1.  Open the folder in VS Code with the PlatformIO extension installed.
-2.  Ensure your ESP32 is connected via USB.
-3.  Click the "Upload" arrow in the PlatformIO toolbar.
-4.  Open the Serial Monitor at `115200` baud rate to view state transition logs.
-```eof
-
-### Ce mai trebuie să faci înainte de predare:
-1.  Nu uita să adaugi în folderul de pe GitHub (lângă acest README și cod) o **schemă a circuitului** (o poți face rapid în Fritzing, Tinkercad sau chiar desenată curat pe foaie și pozată).
-2.  Nu uita să adaugi **videoclipul demonstrativ** în care arăți că merg cele 4 moduri, că merge "long press-ul" care o stinge, și că poți lăsa pe modul BLINK în timp ce led-ul mic de pe placă clipește și el independent. Pui video-ul în folder sau pui un link către el de pe YouTube/Google Drive direct în README la secțiunea *Repository Contents*. Succes la predare!
+*   *[circuit](poza_schematica_tema_4.png)*
+*   *([Demonstration video](https://youtu.be/CeoLYR5alMs))*

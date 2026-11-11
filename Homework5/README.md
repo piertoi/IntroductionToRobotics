@@ -23,8 +23,8 @@ Pentru a îndeplini cerințele tehnice ale temei, codul a fost construit pe urm�
 
 ## Asamblare Hardware
 *(Înlocuiește acest text cu o imagine clară a schemei circuitului și o fotografie a montajului tău fizic asamblat.)*
-![Schema Circuit](<poze/Screenshot 2026-11-11 225243.png>)
-! [fotografie circuit](<>)
+<img src="poze/Screenshot 2026-11-11 225243.png" width="400">
+<img src="poze/WhatsApp Image 2026-11-11 at 22.52.06.jpeg" width="400">
 
 ## Demonstrație Video
 [Demonstrație Video YouTube](https://youtu.be/013rA7s3R0I)

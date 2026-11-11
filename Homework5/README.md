@@ -23,9 +23,9 @@ Pentru a îndeplini cerințele tehnice ale temei, codul a fost construit pe urm�
 
 ## Asamblare Hardware
 *(Înlocuiește acest text cu o imagine clară a schemei circuitului și o fotografie a montajului tău fizic asamblat.)*
-* [Inserează imagine schema/wiring]
-* [Inserează fotografie circuit]
+![Schema Circuit](<poze/Screenshot 2026-11-11 225243.png>)
+! [fotografie circuit](<>)
 
 ## Demonstrație Video
-*(https://youtu.be/013rA7s3R0I)*
+[Demonstrație Video YouTube](https://youtu.be/013rA7s3R0I)
 * [Link către demonstrația video pe YouTube sau Google Drive]

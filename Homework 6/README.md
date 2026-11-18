@@ -105,8 +105,8 @@ State transitions, button requests, ignored duplicate requests, floor progressio
 ## 6. Circuit Diagram & Media
 
 ### Circuit Schematic / Assembly
-* Schematic diagram: `diagram.png` *(update filename if different)*
-* Assembled breadboard photo: `circuit.jpg` *(update filename if different)*
+<img src="circuit.jpg" alt="Assembled Circuit" width="450">
+<img src="" alt="Assembled Circuit" width="450"> 
 
 ### Video Demonstration
 * **Video Demo Link**: [Watch Video Demonstration Here](https://youtu.be/cl6Y02WX4m4)

@@ -106,7 +106,7 @@ State transitions, button requests, ignored duplicate requests, floor progressio
 
 ### Circuit Schematic / Assembly
 <img src="circuit.jpg" alt="Assembled Circuit" width="450">
-<img src="" alt="Assembled Circuit" width="450"> 
+<img src="photos/poza.jpeg" alt="Assembled Circuit" width="450"> 
 
 ### Video Demonstration
 * **Video Demo Link**: [Watch Video Demonstration Here](https://youtu.be/cl6Y02WX4m4)

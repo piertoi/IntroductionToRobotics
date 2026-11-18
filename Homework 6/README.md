@@ -109,4 +109,4 @@ State transitions, button requests, ignored duplicate requests, floor progressio
 * Assembled breadboard photo: `circuit.jpg` *(update filename if different)*
 
 ### Video Demonstration
-* **Video Demo Link**: [Watch Video Demonstration Here](INSERT_YOUR_VIDEO_LINK_HERE)
+* **Video Demo Link**: [Watch Video Demonstration Here](https://youtu.be/cl6Y02WX4m4)

@@ -144,11 +144,11 @@ idf.py build flash monitor
 <!-- Replace the paths below with your actual photos placed in a docs/ or assets/ folder -->
 | Full Breadboard Setup | Controls & Sensors Close-Up |
 | :---: | :---: |
-| ![Full Setup](assets/setup_full.jpg) | ![Sensors Close-Up](assets/setup_closeup.jpg) |
+| ![Full Setup](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) | ![Sensors Close-Up](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) |
 
 | Gameplay (Sub-Pixel Movement & Boss) | Level Select Menu |
 | :---: | :---: |
-| ![Gameplay](assets/gameplay.jpg) | ![Level Select](assets/level_select.jpg) |
+| ![Gameplay](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) | ![Level Select](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) |
 
 ### Demo Video
 <!-- Replace the thumbnail and YouTube/Drive link below -->

@@ -149,11 +149,12 @@ idf.py build flash monitor
 
 | Gameplay (Sub-Pixel Movement & Boss) | Breadboard Schematic |
 | :---: | :---: |
-| <img src="pictures/lcd_closeup.jpeg" alt="Gameplay" width="400"> | <img src="PATH_POZA_4" alt="Level Select Menu" width="400"> |
+| <img src="pictures/lcd_closeup.jpeg" alt="Gameplay" width="400"> | <img src="pictures/schematica_joc.png" alt="Level Select Menu" width="400"> |
 
 ### Demo Video
-<a href="https://youtube.com/shorts/lX-UQLBXnhw?feature=share">
-  <img src="PATH_THUMBNAIL" alt="Boss Rush Demo Video" width="500">
+### Demo Video
+<a href="https://www.youtube.com/watch?v=lX-UQLBXnhw">
+  <img src="https://img.youtube.com/vi/lX-UQLBXnhw/hqdefault.jpg" alt="Boss Rush Demo Video" width="500">
 </a>
 
-> **Direct link:** [Watch Full Gameplay Demo (All 3 Bosses, Tilt Dash & LDR Ult)](https://youtube.com/shorts/lX-UQLBXnhw?feature=share)
+> **Direct link:** [Watch Full Gameplay Demo (All 3 Bosses, Tilt Dash & LDR Ult)](https://www.youtube.com/watch?v=lX-UQLBXnhw)

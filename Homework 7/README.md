@@ -140,18 +140,20 @@ idf.py build flash monitor
 
 ## Photos & Demo Video
 
+## Photos & Demo Video
+
 ### Breadboard Setup
-<!-- Replace the paths below with your actual photos placed in a docs/ or assets/ folder -->
 | Full Breadboard Setup | Controls & Sensors Close-Up |
 | :---: | :---: |
-| ![Full Setup](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) | ![Sensors Close-Up](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) |
+| <img src="pictures/Boss_Rush_Board.jpeg" alt="Full Breadboard Setup" width="400"> | <img src="pictures/control_pad.jpeg" alt="Controls & Sensors Close-Up" width="400"> |
 
-| Gameplay (Sub-Pixel Movement & Boss) | Level Select Menu |
+| Gameplay (Sub-Pixel Movement & Boss) | Breadboard Schematic |
 | :---: | :---: |
-| ![Gameplay](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) | ![Level Select](<img src="assets/setup_full.jpg" alt="Full Breadboard Setup" width="500">) |
+| <img src="pictures/lcd_closeup.jpeg" alt="Gameplay" width="400"> | <img src="PATH_POZA_4" alt="Level Select Menu" width="400"> |
 
 ### Demo Video
-<!-- Replace the thumbnail and YouTube/Drive link below -->
-[![Boss Rush Demo Video](assets/video_thumbnail.jpg)](https://youtu.be/YOUR_VIDEO_LINK_HERE)
+<a href="https://youtu.be/YOUR_VIDEO_LINK_HERE">
+  <img src="PATH_THUMBNAIL" alt="Boss Rush Demo Video" width="500">
+</a>
 
 > **Direct link:** [Watch Full Gameplay Demo (All 3 Bosses, Tilt Dash & LDR Ult)](https://youtu.be/YOUR_VIDEO_LINK_HERE)
